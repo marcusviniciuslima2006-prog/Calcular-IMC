@@ -1,0 +1,76 @@
+    /*  CSS RESET Simples */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    width: 100%;
+    min-height: 100%;
+    line-height: 2;
+
+    font-family: sans-serif;
+    font-size: large;
+    background-color: gray;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+
+    /* Caixa principal com os campos */
+
+section {
+
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+
+    border-radius: 12px;
+    border: 1px solid black;
+
+    text-align: center;
+
+    background-color: lightskyblue;
+    box-shadow: 0 1px 10px rgb(20, 20, 20)
+
+}
+
+
+
+    /* Modificação do campo de texto e botão */
+
+input, button {
+
+    width: 50%;
+    padding: 10px;
+    margin: 10px;
+
+    border-radius: 12px;
+    border: 1px solid black;
+    background-color: azure;
+
+}
+
+button {
+    width: auto;
+}
+
+button:hover {
+    background-color: rgb(202, 214, 214);
+}
+
+
+
+    /* Deixar a classificação em Negrito */
+
+#classificacaoIMC {
+
+    font-weight: bold;
+
+}

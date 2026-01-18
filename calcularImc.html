@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular IMC</title>
+    <link rel="stylesheet" href="calcularImcStyle.css">
+    <script src="calcularImcjs.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <section>
+
+            <h1>Calculadora de IMC Online</h1>
+            <p>Adicione nos campos seu peso e altura para calcular seu IMC</p>
+
+            <!-- Campo de Input para peso em kg -->
+            <label for="peso"><strong>Peso (em Kg)</strong></label><br>
+            <input type="number" id="peso" placeholder="Ex: 65" required><br>
+
+            <!-- Campo de Input para altura em metros -->
+            <label for="altura"><strong>Altura (em Metros)</strong></label><br>
+            <input type="number" id="altura" placeholder="Ex: 1,70" required><br>
+
+            <!-- Botão para calcular o IMC -->
+            <button onclick="calcularIMC()">Calcular IMC</button>
+
+
+            <!-- Um <p> para exibir o valor do calculo -->
+            <P id="resultadoIMC"></P>
+            <!-- Outro <p> para exibir se está abaixo/sobre/acima do peso e etc -->
+            <p id="classificacaoIMC"></p>
+            
+        </section>
+    </main>
+</body>
+
+</html>
